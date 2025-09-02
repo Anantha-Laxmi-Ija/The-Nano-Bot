@@ -1,5 +1,5 @@
 # The-Nano-Bot
-NanoBot is a robotic arm which can be controlled remotely from a device. Our device is a compact rotatable device made of 3d printed body which can lift about 100-200 grams of weight. Our main aim was to maneuver the device seamlessly and pick and drop the weights with precision.
+NanoBot is an ESP32-based robotic arm which can be controlled remotely from a device. Our device is a compact rotatable device made of 3d printed body which can lift about 100-200 grams of weight. Our main aim was to maneuver the device seamlessly and pick and drop the weights with precision.
 
 ---
 
